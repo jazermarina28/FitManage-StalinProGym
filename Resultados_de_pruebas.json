@@ -1,0 +1,71 @@
+{
+  "fecha": "2026-12-02T00:35:25.3976947-05:00",
+  "aprobado": true,
+  "casos": [
+    {
+      "prueba": "Conexi\u00F3n a la base aislada",
+      "resultado": "APROBADA",
+      "milisegundos": 490
+    },
+    {
+      "prueba": "Autenticaci\u00F3n de dos roles",
+      "resultado": "APROBADA",
+      "milisegundos": 872
+    },
+    {
+      "prueba": "Alta con plan y reintento sin duplicar",
+      "resultado": "APROBADA",
+      "milisegundos": 224
+    },
+    {
+      "prueba": "Edici\u00F3n y baja conservan contrato",
+      "resultado": "APROBADA",
+      "milisegundos": 73
+    },
+    {
+      "prueba": "Abono parcial mantiene saldo",
+      "resultado": "APROBADA",
+      "milisegundos": 266
+    },
+    {
+      "prueba": "Pago completo habilita autom\u00E1ticamente",
+      "resultado": "APROBADA",
+      "milisegundos": 57
+    },
+    {
+      "prueba": "Ingreso con membres\u00EDa habilitada",
+      "resultado": "APROBADA",
+      "milisegundos": 59
+    },
+    {
+      "prueba": "Turno y salario",
+      "resultado": "APROBADA",
+      "milisegundos": 27
+    },
+    {
+      "prueba": "Recepci\u00F3n carece de acceso a salarios",
+      "resultado": "APROBADA",
+      "milisegundos": 5
+    },
+    {
+      "prueba": "Venta de dos productos e idempotencia",
+      "resultado": "APROBADA",
+      "milisegundos": 74
+    },
+    {
+      "prueba": "Sobreventa revierte todas las l\u00EDneas y expone alerta",
+      "resultado": "APROBADA",
+      "milisegundos": 9
+    },
+    {
+      "prueba": "Reporte de ingresos y ventas por periodo",
+      "resultado": "APROBADA",
+      "milisegundos": 45
+    },
+    {
+      "prueba": "Indicadores y filtros de vencimiento",
+      "resultado": "APROBADA",
+      "milisegundos": 32
+    }
+  ]
+}
