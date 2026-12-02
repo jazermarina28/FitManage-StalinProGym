@@ -11,7 +11,7 @@ dotnet publish src/StalinProGym.Web -c Release -o app
 .\demostracion\Preparar_demo.ps1 -Servidor '.\SQLEXPRESS'
 ```
 
-Abra http://localhost:5196/Cuenta/Login. La consola genera credenciales temporales para dueño y recepción y carga agua y toallas ficticias. Cada ejecución crea una base de ensayo nueva. Desde **Tienda y reportes**, registre una venta, revise el nuevo stock y consulte sus ingresos por fecha.
+Abra http://localhost:5196/Cuenta/Login. La consola genera credenciales temporales para dueño y recepción y carga 24 socios, 24 membresías, 18 cobros, 12 asistencias, ocho productos y ocho ventas ficticias. Cada ejecución crea una base de ensayo nueva. Desde **Tienda y reportes**, registre una venta, revise el nuevo stock y consulte sus ingresos por fecha.
 
 ## Revisar el proyecto
 
